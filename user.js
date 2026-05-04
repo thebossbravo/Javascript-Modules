@@ -1,0 +1,10 @@
+export default class user {
+    constructor(email, name) {
+        this._id = email;
+        this._name = name;
+    }
+
+    greeting() {
+        return `Hello, my name is ${this._name} and my email is ${this._email}`;
+    }
+}
